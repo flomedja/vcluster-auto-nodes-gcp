@@ -52,7 +52,7 @@ data "google_compute_image" "cpu" {
 # GPU nodes use Deep Learning VM with pre-installed NVIDIA drivers
 data "google_compute_image" "gpu" {
   count   = local.is_gpu_node ? 1 : 0
-  family  = "common-cu128-ubuntu-2404-nvidia-570"
+  family  = "common-cu129-ubuntu-2404-nvidia-580"
   project = "deeplearning-platform-release"
 }
 
